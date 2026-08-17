@@ -14,4 +14,4 @@ Almost everything I publish here is tooling I use every day. They are MCP server
 
 I write about how I build and run these on [Zenn](https://zenn.dev/rimon) and [hooly.jp](https://www.hooly.jp), both in Japanese.
 
-Away from the keyboard I keep poisonous plants. The handle comes from aconitine.
+Away from the keyboard I keep poisonous plants. The handle comes from Mimosa pudica, which makes mimosine.

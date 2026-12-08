@@ -11,7 +11,7 @@
 
 ---
 
-### Currently supervised by Kohaku
+### Currently supervised by my desktop cat, Kohaku
 
 <p align="center">
   <a href="https://sotto.pet">

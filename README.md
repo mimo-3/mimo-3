@@ -6,7 +6,7 @@
 
 <p align="center">
   CTO / CPO at <a href="https://forward-career.jp">Forward, Inc.</a> (Tokyo) · Raycast Official Ambassador<br />
-  <sub><em>Mimosa pudica</em> — folds when touched, produces mimosine, somehow still ships macOS apps and Rust CLIs.</sub>
+  <sub><em>Mimosa pudica</em> — folds when touched, produces mimosine, somehow still ships some apps.</sub>
 </p>
 
 ---
@@ -15,18 +15,21 @@
 
 <p align="center">
   <a href="https://sotto.pet">
-    <img src="assets/sottopet-og.png" alt="SottoPet — It tells you. Out loud." width="720" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sottopet-banner-dark.png" />
+      <img src="assets/sottopet-banner-light.png" alt="SottoPet banner: Can't we just be cute? Kohaku, a pixel cat, asks whether to run a migration on the dev DB" width="720" />
+    </picture>
   </a>
 </p>
 
-**[SottoPet](https://sotto.pet)** is a macOS app where a pet (this one is Kohaku 🧡) sits on your screen and keeps your coding agents (Claude Code, Codex, and four more kinds) organized in chat — so you don't have to babysit a wall of terminal tabs.
+**[SottoPet](https://sotto.pet)** is a macOS app for running coding agents — Claude Code, Codex, and four other kinds — in chat, with conversations, code editing, and a terminal lined up in one window so you can see what's running where at a glance. It can also kick off tasks automatically from GitHub PRs or Slack mentions.
 
-> *"It tells you. Out loud."*
+> *"Command 100 agents from right here."*
 >
-> 🐱 **"dev DB にマイグレーション流していい？"**  
+> 🐱 **"Mind if I run the migration on the dev DB?"**  
 > <kbd>Yes, run it</kbd> <kbd>No, step away from the DB</kbd>
 
-It speaks up with a voice and a speech bubble whenever an agent needs you, takes your answer right there, and lets you reply from your iPhone when you've wandered away from the desk.
+Pick one of nine desktop pets (mine is Kohaku 🧡) to sit on your screen and keep you posted with a voice and a speech bubble. Away from the desk, you can still check in from your iPhone and talk to Claude Code running on the Mac in your bag.
 
 ---
 
@@ -53,9 +56,9 @@ I write about how I build and run all of this — in Japanese — on [Zenn](http
 <summary>🌿 <code>Mimosa pudica</code> — please do not touch</summary>
 <br />
 <p align="center">
-  <img src="assets/kohaku-sad.gif" alt="Kohaku with ears drooping, very sad" width="140" />
+  <img src="assets/kohaku-woken.gif" alt="Kohaku, woken from a nap, glaring with teary eyes and then curling back up" width="140" />
 </p>
 <p align="center">
-  <sub>Great, now it folded. Kohaku is upset. Away from the keyboard I really do keep poisonous plants — the handle comes from <em>Mimosa pudica</em>, which makes mimosine. You were warned.</sub>
+  <sub>It literally said <em>do not touch</em>. Now you woke Kohaku up — close it quietly and maybe the nap can still be saved.</sub>
 </p>
 </details>
